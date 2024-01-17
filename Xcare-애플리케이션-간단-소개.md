@@ -1,7 +1,7 @@
 
 # 👀 기존 Xcare 애플리케이션 간단 소개
 
-![image-20240117233843790](D:\타이포라\md\Nest\img\readme\image-20240117233843790.png)
+![image-20240117233843790](https://github.com/stop77/nest-from-spring/assets/35807836/adde6ea2-06d4-44da-a930-3ae0def4edce)
 
 *기획서 화면입니다.
 
@@ -14,15 +14,15 @@ Xcare 애플리케이션의 주요 기능은 사용자가 현재 섭취 중인 �
 
 - 프로젝트 내내 많이 사용된 기술들
 
-<img src="D:\타이포라\md\Nest\img\readme\images%2F1705501381476.png" alt="stackticon" />
+<img src="https://github.com/stop77/nest-from-spring/assets/35807836/4651e7f9-333f-47eb-8fcf-d1b765dd5d1e" alt="stackticon" />
 
 - 프로젝트 초창기 세팅에 사용된 기술들
 
-<img src="D:\타이포라\md\Nest\img\readme\images%2F1705503677127.png" alt="stackticon" />
+<img src="https://github.com/stop77/nest-from-spring/assets/35807836/84f490da-3d81-4df0-abd6-771db11b4af6" alt="stackticon" />
 
 - 모니터링 및 유지 보수
 
-  ![Owner avatar](D:\타이포라\md\Nest\img\readme\12287507.png) Java Scouter
+  ![Owner avatar](https://github.com/stop77/nest-from-spring/assets/35807836/04652a9a-19cb-4b52-9f4d-7f9284cb4f47)Java Scouter
 
   ![Owner avatar](https://github.com/stop77/nest-from-spring/assets/35807836/82f712d6-32d8-43db-a9e3-8ecd2cdd620c)nGrinder
 
