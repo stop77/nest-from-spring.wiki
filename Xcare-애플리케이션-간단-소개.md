@@ -24,7 +24,7 @@ Xcare 애플리케이션의 주요 기능은 사용자가 현재 섭취 중인 �
 
   ![Owner avatar](D:\타이포라\md\Nest\img\readme\12287507.png) Java Scouter
 
-  ![Owner avatar](D:\타이포라\md\Nest\img\readme\6589568.png)nGrinder
+  ![Owner avatar](https://github.com/stop77/nest-from-spring/assets/35807836/82f712d6-32d8-43db-a9e3-8ecd2cdd620c)nGrinder
 
 
 
